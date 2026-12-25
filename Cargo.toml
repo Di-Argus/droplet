@@ -1,0 +1,7 @@
+[workspace]
+resolver = "2"
+members =  [
+  "crates/droplet-proto",
+  "crates/droplet-client",
+  "crates/droplet-relay"
+]

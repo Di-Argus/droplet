@@ -1,0 +1,9 @@
+/target
+**/target
+
+.vscode
+.idea
+
+crates/droplet-proto/Cargo.lock
+crates/droplet-client/Cargo.lock 
+crates/droplet-relay/Cargo.lock
